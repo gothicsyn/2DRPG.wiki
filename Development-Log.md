@@ -1,34 +1,35 @@
 # Version 0.0.1
 Basic Setup of Unity 2018, the reason being for some reason 2019 won’t run on my laptop. 
-Added
-* •	Sprite Sheets for character
-* •	Basic Character Movement
-* •	Basic control systems
-* •	Small background area
-* •	Map physics
-* •	Animation to player
-* •	Basic Character Animations
+
+### Added
+* 	Sprite Sheets for character
+* 	Basic Character Movement
+* 	Basic control systems
+* 	Small background area
+* 	Map physics
+* 	Animation to player
+* 	Basic Character Animations
 
 
-Version 0.0.1a
-Added
-* •	Scene Transition System
-* •	Custom Camera
-* Fixed
-* •	Issue with animations not working at run time
+# Version 0.0.1a
+### Added
+* 	Scene Transition System
+* 	Custom Camera
+### Fixed
+* 	Issue with animations not working at run time
 
 
-Version 0.0.2
-Added
-•	New Maps
-•	Fading between areas
-Updated
-•	Camera Controller to prevent camera leaving screen area
-•	Character Controller to keep the player inside the maps
-•	Tile Map on Area 1
-•	Loading system that manages what loads between areas and game start up
-Fixed
-•	Transition between scene. Had not set the area name correctly.
+# Version 0.0.2
+### Added
+* 	New Maps
+* 	Fading between areas
+### Updated
+* 	Camera Controller to prevent camera leaving screen area
+* 	Character Controller to keep the player inside the maps
+* 	Tile Map on Area 1
+* 	Loading system that manages what loads between areas and game start up
+### Fixed
+* 	Transition between scene. Had not set the area name correctly.
 
 
 Version 0.0.3
