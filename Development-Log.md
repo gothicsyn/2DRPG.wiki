@@ -1,4 +1,4 @@
-Version 0.0.1
+# Version 0.0.1
 Basic Setup of Unity 2018, the reason being for some reason 2019 won’t run on my laptop. 
 Added
 * •	Sprite Sheets for character
