@@ -93,7 +93,18 @@ Basic Setup of Unity 2018, the reason being for some reason 2019 won’t run on 
 
 # Version 0.5.1
 ### Added
-* 	Quest System
+* Quest System.
+* Save/Load System.
+
 ### Updated
+* Engine update to Unity 2018.4.31f1.
+* Moved from DevOpsAzure to GitHub.
+* Update menu to allow for saving from the menu.
+
 ### Fixed
+* Scene transitions.
+* Error in which the player character was duplicated.
+* Camera issue preventing access to the return scene change.
+* Issue causing data not to be loaded correctly.
+* Fixed a collision issue in the shop.
 
