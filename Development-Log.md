@@ -108,3 +108,16 @@ Basic Setup of Unity 2018, the reason being for some reason 2019 won’t run on 
 * Issue causing data not to be loaded correctly.
 * Fixed a collision issue in the shop.
 
+# Version 0.5.1
+### Added
+* Audio Manager
+* Main Menu
+
+### Updated
+* Back end systems, collab and in app purchases. 
+* Transition Zones, these were altered after the tilesets update.
+
+### Fixed
+* Audio Manager not starting/loading correctly
+
+
